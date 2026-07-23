@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel - Gabepaixão</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 Filmes da Marvel</h1>
+
+    <input
+        type="text"
+        id="pesquisa"
+        placeholder="Pesquisar filme..."
+    >
+
+    <nav>
+        <button id="todos">Todos</button>
+        <button id="assistir">Quero Assistir</button>
+        <button id="vistos">Assistidos</button>
+        <button id="ranking">Ranking</button>
+    </nav>
+</header>
+
+<main id="filmes" class="grid"></main>
+
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <h2 id="tituloFilme"></h2>
+
+        <img id="poster" src="" alt="Poster">
+
+        <label>Sua nota</label>
+
+        <input
+            type="range"
+            id="nota"
+            min="0"
+            max="10"
+            value="5"
+        >
+
+        <span id="valorNota">5</span>
+
+        <div class="acoes">
+
+            <button id="salvarNota">
+                Salvar Nota
+            </button>
+
+            <button id="queroAssistir">
+                Quero Assistir
+            </button>
+
+            <button id="assistido">
+                Marcar Assistido
+            </button>
+
+        </div>
+
+        <button id="fechar">
+            Fechar
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
